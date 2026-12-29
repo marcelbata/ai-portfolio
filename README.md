@@ -1,6 +1,6 @@
 # Marcel BATAMACK — Applied AI Portfolio
 
-A portfolio of AI-assisted, commercially focused prototypes for exploration and interviews. No actual customers, revenue, admissions decisions, or production performance are represented.
+A portfolio of commercially focused prototypes for exploration and interviews. No actual customers, revenue, admissions decisions, or production performance are represented.
 
 ## 001 — LeadLens
 A bilingual admissions inquiry triage tool. This prototype routes text into five categories, flags uncertain predictions for a human reviewer, suggests an administrative next action, supports manual overrides, and exports an Excel-compatible CSV.
@@ -13,4 +13,3 @@ A bilingual admissions inquiry triage tool. This prototype routes text into five
 
 **Hosting:** static website; GitHub Pages supports free non-commercial portfolios and demonstrations from public repositories. Production SaaS requires separate compliant hosting. The site has no billing or production accounts.
 
-**Attribution:** Portfolio assembled by Koko (AI assistant) for Marcel BATAMACK. Prototype code is AI-generated with tests; no claim of solo authorship.
