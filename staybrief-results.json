@@ -1,0 +1,45 @@
+{
+  "cases": 42,
+  "answerable": 33,
+  "unsupported": 9,
+  "lexicalRecallAt3": [
+    29,
+    33
+  ],
+  "enhancedRecallAt3": [
+    33,
+    33
+  ],
+  "coverage": [
+    31,
+    42
+  ],
+  "correctAmongAnswered": [
+    31,
+    31
+  ],
+  "correctHandoffs": [
+    9,
+    9
+  ],
+  "falseRejections": [
+    2,
+    33
+  ],
+  "failures": [
+    {
+      "lang": "zh",
+      "q": "高增地铁站换乘三号航站楼从哪个出口走",
+      "expected": "gao-new",
+      "actual": null,
+      "reason": "More than one possible topic. Ask the guest to clarify or handle the questions separately."
+    },
+    {
+      "lang": "zh",
+      "q": "哪座城际铁路车站直达T3",
+      "expected": "east",
+      "actual": null,
+      "reason": "No complete topic match in the curated evidence."
+    }
+  ]
+}

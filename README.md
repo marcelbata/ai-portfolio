@@ -13,3 +13,6 @@ A bilingual admissions inquiry triage tool. This prototype routes text into five
 
 **Hosting:** static website; GitHub Pages supports free non-commercial portfolios and demonstrations from public repositories. Production SaaS requires separate compliant hosting. The site has no billing or production accounts.
 
+
+## 002 — StayBrief
+Multilingual hotel reception evidence retrieval with dated source cards, safe handoff and a reproducible lexical-versus-concept retrieval benchmark. [Demo](https://marcelbata.github.io/ai-portfolio/projects/staybrief/) · [Product, method and evaluation](STAYBRIEF.md). No paid APIs, live transport lookup or generative model.
